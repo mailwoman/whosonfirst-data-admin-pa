@@ -9,7 +9,19 @@
     "geom:bbox":"-82.752,9.30882,-82.752,9.30882",
     "geom:latitude":9.30882,
     "geom:longitude":-82.752,
+    "gn:admin1_code":"NT",
+    "gn:asciiname":"Naso Tjer Di",
+    "gn:country_code":"PA",
+    "gn:dem":1078,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12508964,
+    "gn:latitude":9.30882,
+    "gn:longitude":-82.752,
+    "gn:modification_date":"2023-01-28",
+    "gn:name":"Naso Tj\u00ebr Di",
     "gn:population":5000,
+    "gn:timezone":"America/Panama",
     "iso:country":"PA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 12508964 (Naso Tj\u00ebr Di): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12508964"
+        },
+        {
+            "citation":"GeoNames row 12508964: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12508964"
         }
     ],
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094845,
-    "wof:lastmodified":1795801395,
+    "wof:lastmodified":1795933031,
     "wof:name":"Naso Tj\u00ebr Di",
     "wof:parent_id":85632179,
     "wof:placetype":"region",
