@@ -26,6 +26,12 @@
     "lbl:bbox":"-82.18653,8.46954,-82.14653,8.50954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897935684671: \"e2148477-ba2f-4c27-ae8f-20869a0c5fcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10347363
+        "gn:id":10347363,
+        "ovtr:id":"e2148477-ba2f-4c27-ae8f-20869a0c5fcb"
     },
     "wof:country":"PA",
     "wof:geomhash":"eedb8b821132c9ccce4336d35b5c8d63",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343835301,
-    "wof:lastmodified":1566673027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chorchita Arriba",
     "wof:parent_id":421184905,
     "wof:placetype":"locality",

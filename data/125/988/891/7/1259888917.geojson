@@ -26,6 +26,12 @@
     "lbl:bbox":"-82.88875,8.68883,-82.84875,8.72883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161154856233: \"2954d275-45ee-4bf5-8717-99307329ea79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3703841
+        "gn:id":3703841,
+        "ovtr:id":"2954d275-45ee-4bf5-8717-99307329ea79"
     },
     "wof:country":"PA",
     "wof:geomhash":"23499447387546e123d93ef194f61e83",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259888917,
-    "wof:lastmodified":1566673579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nueva Delly",
     "wof:parent_id":1108693261,
     "wof:placetype":"locality",

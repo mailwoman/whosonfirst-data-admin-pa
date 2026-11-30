@@ -26,6 +26,12 @@
     "lbl:bbox":"-81.10472,7.94833,-81.06472,7.98833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528469951413: \"2b350d5c-e821-4a6e-bb99-9207cd0daffb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3704210
+        "gn:id":3704210,
+        "ovtr:id":"2b350d5c-e821-4a6e-bb99-9207cd0daffb"
     },
     "wof:country":"PA",
     "wof:geomhash":"3809581e8b8606da36d117308fff80e5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260272045,
-    "wof:lastmodified":1566673317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mojarras",
     "wof:parent_id":421171341,
     "wof:placetype":"locality",

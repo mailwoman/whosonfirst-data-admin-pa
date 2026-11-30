@@ -26,6 +26,12 @@
     "lbl:bbox":"-77.53617,8.26266,-77.49617,8.30266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525512898316: \"3556d728-7350-46b0-b25a-2a9a7ffdd696\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7543988
+        "gn:id":7543988,
+        "ovtr:id":"3556d728-7350-46b0-b25a-2a9a7ffdd696"
     },
     "wof:country":"PA",
     "wof:geomhash":"6f11249c05f1343bd1227c98c1b99a63",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226220501,
-    "wof:lastmodified":1566673623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazaret",
     "wof:parent_id":1108693203,
     "wof:placetype":"locality",

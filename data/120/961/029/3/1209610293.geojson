@@ -26,6 +26,12 @@
     "lbl:bbox":"-81.12,8.19667,-81.08,8.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515199503436: \"b4874d5b-5251-4144-b012-2409aedc7d76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3705758
+        "gn:id":3705758,
+        "ovtr:id":"b4874d5b-5251-4144-b012-2409aedc7d76"
     },
     "wof:country":"PA",
     "wof:geomhash":"c8e6947fbc4a5b5430810f2ff51e597b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209610293,
-    "wof:lastmodified":1566673255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llano del Castillo",
     "wof:parent_id":85632179,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-81.29252,8.64366,-81.25252,8.68366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018773138441: \"62c7b374-5cca-49c3-a074-e88aad8e1186\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10348602
+        "gn:id":10348602,
+        "ovtr:id":"62c7b374-5cca-49c3-a074-e88aad8e1186"
     },
     "wof:country":"PA",
     "wof:geomhash":"2a9285753c3e8d2ef1c96e5b01b7a915",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276417667,
-    "wof:lastmodified":1566673202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guacamayo",
     "wof:parent_id":1108693223,
     "wof:placetype":"locality",

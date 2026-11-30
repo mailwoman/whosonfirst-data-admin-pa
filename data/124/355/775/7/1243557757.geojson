@@ -26,6 +26,12 @@
     "lbl:bbox":"-82.84273,8.32536,-82.80273,8.36536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662106840025: \"bfa7f15c-52de-43e1-bcde-4446c9f3508e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10347275
+        "gn:id":10347275,
+        "ovtr:id":"bfa7f15c-52de-43e1-bcde-4446c9f3508e"
     },
     "wof:country":"PA",
     "wof:geomhash":"175e6121135da238ea2c2c928869909e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243557757,
-    "wof:lastmodified":1566673484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Finca Malaqueto",
     "wof:parent_id":1108693189,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-81.32284,8.09791,-81.28284,8.13791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442978118684: \"1c1c5c6d-d9da-4e09-9b21-fc1c6afce19a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3714005
+        "gn:id":3714005,
+        "ovtr:id":"1c1c5c6d-d9da-4e09-9b21-fc1c6afce19a"
     },
     "wof:country":"PA",
     "wof:geomhash":"a6f0eaf1617caf4f3941d044674f374a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343750863,
-    "wof:lastmodified":1566673069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boca de Monte",
     "wof:parent_id":421171349,
     "wof:placetype":"locality",

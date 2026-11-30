@@ -26,6 +26,12 @@
     "lbl:bbox":"-80.33975,7.60163,-80.29975,7.64163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888686367761: \"f0b5e6c5-5507-4256-a4b1-3ba8cd82f400\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3700218,
+        "ovtr:id":"f0b5e6c5-5507-4256-a4b1-3ba8cd82f400",
         "wk:page":"Vallerriquito"
     },
     "wof:country":"PA",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1360280015,
-    "wof:lastmodified":1566673399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vallerriquito",
     "wof:parent_id":421172507,
     "wof:placetype":"locality",

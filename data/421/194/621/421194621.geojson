@@ -13,6 +13,12 @@
     "lbl:bbox":"-79.90333,9.33,-79.86333,9.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782025011168: \"4647d9e3-1ac8-4e26-99a1-1b9e4a05f693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:concordances":{
         "gn:id":3702057,
         "gp:id":159926,
+        "ovtr:id":"4647d9e3-1ac8-4e26-99a1-1b9e4a05f693",
         "qs_pg:id":887577
     },
     "wof:country":"PA",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":421194621,
-    "wof:lastmodified":1566673428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rainbow City",
     "wof:parent_id":1108693211,
     "wof:placetype":"locality",

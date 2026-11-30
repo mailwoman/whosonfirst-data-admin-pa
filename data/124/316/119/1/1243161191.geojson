@@ -26,6 +26,12 @@
     "lbl:bbox":"-80.83667,8.23,-80.79667,8.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595257094154: \"4a6f9a81-c55a-455d-91c2-2875a79fe30a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3714274
+        "gn:id":3714274,
+        "ovtr:id":"4a6f9a81-c55a-455d-91c2-2875a79fe30a"
     },
     "wof:country":"PA",
     "wof:geomhash":"258aedbafa06d93f3f9cfc23b74bcf9b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243161191,
-    "wof:lastmodified":1566673531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barro Prieto",
     "wof:parent_id":1108693199,
     "wof:placetype":"locality",

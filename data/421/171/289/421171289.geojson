@@ -13,6 +13,12 @@
     "lbl:bbox":"-79.65333,8.86333,-79.61333,8.90333",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=421203467 name=Arraijan: \"Veracruz is a corregimiento of Arraij\u00e1n district, and localadmin 421204567 Veracruz 1.3 km away already sits under county 421203467.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":10.0,
@@ -62,7 +68,10 @@
     "src:geom":"quattroshapes",
     "src:population":"quattroshapes",
     "wof:belongsto":[
-        85632179
+        85632179,
+        102191575,
+        421203467,
+        1108805611
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -76,14 +85,17 @@
     "wof:geomhash":"53a10e74392bdb4b44126624a85ef0a5",
     "wof:hierarchy":[
         {
+            "continent_id":102191575,
             "country_id":85632179,
-            "locality_id":421171289
+            "county_id":421203467,
+            "locality_id":421171289,
+            "region_id":1108805611
         }
     ],
     "wof:id":421171289,
-    "wof:lastmodified":1690850356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veracruz",
-    "wof:parent_id":-1,
+    "wof:parent_id":421203467,
     "wof:placetype":"locality",
     "wof:population":16172,
     "wof:population_rank":6,

@@ -26,6 +26,12 @@
     "lbl:bbox":"-82.85333,9.59667,-82.81333,9.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332521555179: \"6cb4b906-166e-4a3c-b613-7e0fa4879a02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3705649
+        "gn:id":3705649,
+        "ovtr:id":"6cb4b906-166e-4a3c-b613-7e0fa4879a02"
     },
     "wof:country":"PA",
     "wof:geomhash":"ad54490cb4402177964d41dc579d1f3b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343570791,
-    "wof:lastmodified":1566673045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma Bonito",
     "wof:parent_id":-4,
     "wof:placetype":"locality",

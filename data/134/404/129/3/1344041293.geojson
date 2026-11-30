@@ -26,6 +26,12 @@
     "lbl:bbox":"-81.50333,8.19667,-81.46333,8.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480809236011: \"f9e96c27-c0fd-4005-ae99-2648f6052890\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3705633
+        "gn:id":3705633,
+        "ovtr:id":"f9e96c27-c0fd-4005-ae99-2648f6052890"
     },
     "wof:country":"PA",
     "wof:geomhash":"68e68a03ca0d86ce83d3daf21423a1a7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344041293,
-    "wof:lastmodified":1566673060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma del Guabo",
     "wof:parent_id":1108693229,
     "wof:placetype":"locality",

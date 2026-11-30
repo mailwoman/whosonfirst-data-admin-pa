@@ -27,6 +27,12 @@
     "lbl:bbox":"-79.62,9.24667,-79.58,9.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951354604359: \"f8b3184f-e678-48d4-9a12-eb9c158c5f89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3700353
+        "gn:id":3700353,
+        "ovtr:id":"f8b3184f-e678-48d4-9a12-eb9c158c5f89"
     },
     "wof:country":"PA",
     "wof:geomhash":"e33caf853fcd3b6631b4c565892255e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209320491,
-    "wof:lastmodified":1566673258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumba Vieja",
     "wof:parent_id":85632179,
     "wof:placetype":"locality",
